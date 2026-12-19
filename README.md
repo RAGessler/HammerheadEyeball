@@ -16,7 +16,7 @@ Needs BepInEx 5. Copy `HammerheadEyeball.dll` from the latest release into
 
 ## Multiplayer
 
-The host and every player need the same version. The single rack is a new item that the unmodded game does not know about.
+The server (host) and every player need the same version of the mod. A server without it rejects these loadouts, and a player without it will not recognise the single rack. Do not use the Eyeball loadouts on a server that does not run the mod.
 
 ## Status
 
