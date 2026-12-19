@@ -20,7 +20,7 @@ The host and every player need the same version. The single rack is a new item t
 
 ## Status
 
-Built for game version 0.35. It loads without errors, but has not yet been flight tested.
+Built for game version 0.35.
 
 ## Build
 
